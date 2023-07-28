@@ -33,6 +33,7 @@
 
 ## Include any notes you think are relevant 
 - Technical notes are added in the code itself,
-** If time wasn't a constraint what else would you have done?** - Given a better position to work on this, I will implement dependency injection and add layering structure for any potential upgrades. I will also add a caching method to replace the in-memory database to improve performance.
+
+**If time wasn't a constraint what else would you have done?** - Given a better position to work on this, I will implement dependency injection and add layering structure for any potential upgrades. I will also add a caching method to replace the in-memory database to improve performance.
 
 ** How was this test overall? I.e too hard, too easy, how long it took, etc ** - It is relatively easy given the experience, techniques, and knowledge I have. The main challenge I faced was implementing this project as minimal API as this was my first time using it. Overall it still took me 3 hours to complete. 30 mins review and understand code, 1 hour to study and test minimal API, 1 hour to do the requirements and do some testing and another 30 minutes to create notes and such.
